@@ -1,5 +1,5 @@
 """
-URL configuration for firstproject project.
+URL configuration for first_project project.
 
 The `urlpatterns` list routes URLs to views. For more information please see:
     https://docs.djangoproject.com/en/6.0/topics/http/urls/
@@ -20,5 +20,5 @@ from . import views
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path("", views.home, name="Home")
+    path("", views.home, name="home")
 ]
