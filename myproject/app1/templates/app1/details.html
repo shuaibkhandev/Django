@@ -1,0 +1,24 @@
+{% load static tailwind_tags %}
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>App 1</title>
+           {% comment %} <link rel="stylesheet" href="{% static 'app1/style.css' %}"> {% endcomment %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    {% tailwind_css %} 
+    </head>
+    <body>
+        <h1 class="text-5xl bg-black p-4 font-bold">Hello this is App 1</h1>
+
+        <div>
+            <h3>{{post.title}}</h3>
+            <p>{{post.description}}</p>
+            <img src={{post.image.url}} alt="" srcset="">
+        </div>
+
+        {% comment %} <script src="{% static 'app1/script.js' %}"></script> {% endcomment %}
+    </body>
+</html>
